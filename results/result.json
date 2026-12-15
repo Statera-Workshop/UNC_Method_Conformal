@@ -1,0 +1,16 @@
+{
+ "name": "unc_conformal",
+ "group": "UNCERT",
+ "stage": "S-method",
+ "verdict": "pass",
+ "reason": "coverage at target",
+ "metric": "coverage",
+ "value": 0.9114,
+ "chance": 0.9,
+ "first10_loss": 2.39428,
+ "last10_loss": 0.46007,
+ "gpu_h": 0.001,
+ "gpu": "1",
+ "date": "2026-12-14 15:45",
+ "notes": "mean set size 1.83 of 10 classes; calibration 925"
+}
